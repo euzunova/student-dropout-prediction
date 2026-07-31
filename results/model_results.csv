@@ -1,0 +1,5 @@
+Model,Best params,CV macro-F1,Test accuracy,Test macro-F1
+Decision Tree,"max_depth=10, min_samples_leaf=20",0.6683237810179024,0.7401129943502824,0.6581867003722245
+Naive Bayes,var_smoothing=1e-05,0.2603761599398445,0.2711864406779661,0.2536142486516002
+k-NN,"n_neighbors=11, weights=uniform",0.612887967104575,0.7084745762711865,0.6072222180287447
+Random Forest,"max_depth=None, min_samples_leaf=1, n_estimators=400",0.6705776013159022,0.768361581920904,0.6709064766441815

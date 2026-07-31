@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Archives / local-only files
+*.zip
+report/
+PLAN.md
+
+# Local Claude settings
+.claude/
